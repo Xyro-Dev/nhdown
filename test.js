@@ -22,7 +22,7 @@ const SAVE_LOCAL = false;
 const SHOW_PROGRESS = true;
 
 // translate
-const ENABLE_TRANSLATE = true;
+const ENABLE_TRANSLATE = false
 const TRANSLATE_CONCURRENCY = 5;
 const TRANSLATE_CONFIG = {
   target: 'id'
